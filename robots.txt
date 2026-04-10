@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://neuralcmd.pages.dev/sitemap.xml
